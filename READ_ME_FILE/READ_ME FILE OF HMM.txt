@@ -6,8 +6,6 @@ Google Colab Account: Ensure you have a Google Colab account as this code is des
 
 Dataset: The code requires COVID-19 datasets, including time_series_covid19_confirmed_US.csv and time_series_covid19_deaths_US.csv. These datasets should be uploaded to your Google Drive.
 
-GITHUB LINK:-https://github.com/purushottamkumar2004/FORCASTING_CORONA_VIRUS_TRANSMISSON_PATTERNS-WITH-HIDDEN-MARKOV_MODEL.git
-
 
 Steps to Run
 1)Open Google Colab:
