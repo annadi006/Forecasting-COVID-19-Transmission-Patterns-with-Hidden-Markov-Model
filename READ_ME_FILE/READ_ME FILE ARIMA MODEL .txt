@@ -4,7 +4,6 @@ This code performs time series analysis on COVID-19 data using the ARIMA (AutoRe
 Prerequisites
 Google Colab Account: Ensure you have a Google Colab account as this code is designed to run on this platform.
 
-GITHUB LINK:-https://github.com/purushottamkumar2004/FORCASTING_CORONA_VIRUS_TRANSMISSON_PATTERNS-WITH-HIDDEN-MARKOV_MODEL.git
 
 Dataset: The code requires the COVID-19 dataset (time_series_covid19_confirmed_US.csv). Upload this dataset to your Google Drive.
 
